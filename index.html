@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Save Us Project</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700&display=swap" rel="stylesheet">
+  <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+    rel="stylesheet"/>
+</head>
+
+<style>
+ body {
+  font-family: 'Montserrat', Arial, sans-serif;
+  color: black;
+}
+
+  .icon-square {
+  padding: 0.75rem;
+  border-radius: 0.375rem;
+  }
+
+/* Fade 1.5 detik */
+.carousel.carousel-fade .carousel-item {
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 1s ease-in-out, visibility 1.5s ease-in-out;
+}
+
+.carousel.carousel-fade .carousel-item.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* Background pattern untuk .wrap */
+.wrap {
+  position: relative;
+  background: #ffffff; /* fallback putih */
+  z-index: 0;
+}
+
+.wrap::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("./images/Dog-Texture.svg") center center;
+  background-size: 500px; /* atur ukuran sesuai kebutuhan */
+  opacity: 0.15; /* <<< atur transparansi (0.1 = lebih samar, 0.3 = lebih jelas) */
+  z-index: -1;
+}
+.title-heading {
+  font-size: 2rem; /* default (mobile) */
+}
+.navbar-nav .nav-link {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+.navbar-nav .nav-link::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  left: 50%;   /* mulai dari tengah */
+  bottom: 0;
+  background-color: #000; /* warna garis */
+  transition: all 0.3s ease-in-out;
+}
+
+.navbar-nav .nav-link:hover::after,
+.navbar-nav .nav-link.active::after {
+  width: 100%;   /* full width */
+  left: 0;       /* geser ke kiri supaya rata */
+}
+
+
+
+@media (min-width: 768px) {
+  .title-heading {
+    font-size: 2.5rem; /* tablet */
+  }
+}
+
+@media (min-width: 1440px) {
+  .title-heading {
+    font-size: 3.5rem; /* desktop */
+  }
+}
+
+
+</style>
+
+
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar bg-light fixed-top" aria-label="Offcanvas navbar large">
+    <div class="container-fluid">
+      <a class="navbar-brand fw-medium" href="#">
+        <img src="./images/Black Dog.svg" alt=""width="30" height="24" class="d-inline-block align-text-top mx-1 " />
+        Save Us Project</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar2" aria-controls="offcanvasNavbar2" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="offcanvas offcanvas-end text-bg-light" tabindex="-1" id="offcanvasNavbar2" aria-labelledby="offcanvasNavbar2Label">
+        <div class="offcanvas-header">
+          <img src="./images/Black Dog.svg" alt=""width="40" height="24" class="d-inline-block align-text-center" />
+          <span class="navbar-brand mx-2 my-3">Save Us Project</span>
+          <button type="button" class="btn-close btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+          <ul class="navbar-nav justify-content-start flex-grow-1 mx-5 pe-3 gap-3 fw-semibold">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#title">Home</a>
+            </li>
+              <li class="nav-item">
+              <a class="nav-link" href="#features">Features</a>
+            </li>
+              <li class="nav-item">
+              <a class="nav-link" href="#testimonial">Testimonial</a>
+            </li>
+              <li class="nav-item">
+              <a class="nav-link" href="#cta">Donate</a>
+            </li>
+          </ul>
+          <form class="d-flex mt-3 mt-lg-0" role="search">
+            <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+            <button class="btn btn bg-secondary text-bg-dark" type="submit"><span><i class="ri-search-line"></i></span></button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <div class="wrap"> 
+<!-- Title Section -->
+<section id="title" class="min-vh-100 d-flex align-items-center py-5 mx-3">
+  <div class="container text-center px-3 px-md-4">
+    <h1 class="fw-medium text-body-emphasis title-heading mt-4 mb-2">
+      <span class="title fw-bold">Together We Can Clear The Shelters</span><br>
+      Adopt. Donate. <span class="text-warning">Change a Life</span>
+    </h1>
+
+    <div class="d-flex flex-wrap justify-content-center gap-2 my-3 mt-4 p-2">
+      <button type="button" class="btn btn-outline-dark btn-lg px-4 rounded-pill fw-semibold">Find Your Pet</button>
+      <button type="button" class="btn btn-outline-success btn-lg px-4 rounded-pill fw-semibold">Donate</button>
+    </div>
+
+    <div class="col-lg-8 col-md-10 mx-auto my-4">
+      <img 
+        src="./images/Dog-Title.png" 
+        class="img-fluid w-100 h-auto border rounded-3 shadow-lg" 
+        alt="Dog ready for adoption" 
+        loading="lazy"
+        style="max-width: 600px;"
+      >
+    </div>
+  </div>
+</section>
+
+
+
+
+<!-- Features Section -->
+<section id="features" class="min-vh-100 py-5 d-flex align-items-center">
+  <div class="container" id="hanging-icons">
+    <h2 class="mb-4 fw-bold display-5 text-center">
+      Why Choose Save Us Project for Adoption?
+    </h2>
+
+    <div class="row g-5 py-4 row-cols-1 row-cols-lg-3">
+      <!-- Feature 1 -->
+      <div class="col d-flex align-items-start">
+        <div class="icon-square bg-light text-dark flex-shrink-0 me-3 p-3 rounded">
+          <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" fill="currentColor" class="bi bi-chat-left-heart" viewBox="0 0 16 16">
+            <path d="M14 1a1 1 0 0 1 1 1v8a1 1 0 0 1-1 1H4.414A2 2 0 0 0 3 11.586l-2 2V2a1 1 0 0 1 1-1zM2 0a2 2 0 0 0-2 2v12.793a.5.5 0 0 0 .854.353l2.853-2.853A1 1 0 0 1 4.414 12H14a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2z"/>
+            <path d="M8 3.993c1.664-1.711 5.825 1.283 0 5.132-5.825-3.85-1.664-6.843 0-5.132"/>
+          </svg>
+        </div>
+        <div>
+          <h3 class="fs-3 fw-bold">Pet–Adopter Matching</h3>
+          <p class="fs-5">
+            We carefully connect adopters with pets whose personalities, needs, and energy levels match their lifestyle. This thoughtful process improves the chance of forming a lasting bond, making adoption joyful and rewarding.
+          </p>
+        </div>
+      </div>
+
+      <!-- Feature 2 -->
+      <div class="col d-flex align-items-start">
+        <div class="icon-square bg-light text-dark flex-shrink-0 me-3 p-3 rounded">
+          <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" fill="currentColor" class="bi bi-clipboard-data" viewBox="0 0 16 16">
+            <path d="M4 11a1 1 0 1 1 2 0v1a1 1 0 1 1-2 0zm6-4a1 1 0 1 1 2 0v5a1 1 0 1 1-2 0zM7 9a1 1 0 0 1 2 0v3a1 1 0 1 1-2 0z"/>
+            <path d="M4 1.5H3a2 2 0 0 0-2 2V14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3.5a2 2 0 0 0-2-2h-1v1h1a1 1 0 0 1 1 1V14a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V3.5a1 1 0 0 1 1-1h1z"/>
+            <path d="M9.5 1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5zm-3-1A1.5 1.5 0 0 0 5 1.5v1A1.5 1.5 0 0 0 6.5 4h3A1.5 1.5 0 0 0 11 2.5v-1A1.5 1.5 0 0 0 9.5 0z"/>
+          </svg>
+        </div>
+        <div>
+          <h3 class="fs-3 fw-bold">Transparency & Pet History</h3>
+          <p class="fs-5">
+            Our transparency helps adopters understand their pet’s needs, challenges, and unique traits. By knowing their story, adopters build trust and make informed choices for a successful adoption.
+          </p>
+        </div>
+      </div>
+
+      <!-- Feature 3 -->
+      <div class="col d-flex align-items-start">
+        <div class="icon-square bg-light text-dark flex-shrink-0 me-3 p-3 rounded">
+          <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" fill="currentColor" class="bi bi-person-heart" viewBox="0 0 16 16">
+            <path d="M9 5a3 3 0 1 1-6 0 3 3 0 0 1 6 0m-9 8c0 1 1 1 1 1h10s1 0 1-1-1-4-6-4-6 3-6 4m13.5-8.09c1.387-1.425 4.855 1.07 0 4.277-4.854-3.207-1.387-5.702 0-4.276Z"/>
+          </svg>
+        </div>
+        <div>
+          <h3 class="fs-3 fw-bold">Ongoing Pet Care Support</h3>
+          <p class="fs-5">
+            Adoption is only the beginning. We provide ongoing guidance, health tips, and expert advice to ensure pets enjoy happy and healthy lives in their forever homes.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Testimonial -->
+<!-- Testimonial Carousel -->
+<section id="testimonial" class="mx-3 py-3 d-flex align-items-center" style="min-height: 100vh;">
+  <div class="container py-2 px-5">
+    <div id="testimonialCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+
+      <!-- DOT indicators -->
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+      </div>
+
+      <!-- Carousel items -->
+      <div class="carousel-inner">
+
+        <!-- Testimonial 1 -->
+        <div class="carousel-item active">
+          <div class="row featurette align-items-center">
+            <div class="col-md-7">
+              <h1 class="featurette-heading fs-3 fw-semibold py-3" style="text-decoration: underline;">Testimonial</h1>
+              <h2 class="second-heading fs-1 fw-semibold">
+                First featurette heading.<br>
+                <span class="text-body-secondary my-5">It’ll blow your mind.</span>
+              </h2>
+              <p class="lead fs-4 my-3">
+                "Some great placeholder content for the first featurette here. Imagine some exciting prose here."
+              </p>
+              <p class="second fs-5 fw-medium">Ayu dan Oscar</p>
+            </div>
+            <div class="col-md-5 text-center">
+              <img src="./images/Cakra.svg" class="img-fluid mx-auto" alt="Placeholder image">
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="carousel-item">
+          <div class="row featurette align-items-center">
+            <div class="col-md-7">
+              <h1 class="featurette-heading fs-3 fw-semibold py-3" style="text-decoration: underline;">Testimonial</h1>
+              <h2 class="second-heading fs-1 fw-semibold">
+                Second featurette heading.<br>
+                <span class="text-body-secondary my-5">Even better!</span>
+              </h2>
+              <p class="lead fs-3 my-3">
+                "Another amazing testimonial that keeps your visitors engaged."
+              </p>
+              <p class="second fs-5 fw-medium">Budi & Sinta</p>
+            </div>
+            <div class="col-md-5 text-center">
+              <img src="./images/Cakra.svg" class="img-fluid mx-auto" alt="Placeholder image">
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 3 -->
+        <div class="carousel-item">
+          <div class="row featurette align-items-center">
+            <div class="col-md-7">
+              <h1 class="featurette-heading fs-3 fw-semibold py-3" style="text-decoration: underline;">Testimonial</h1>
+              <h2 class="second-heading fs-1 fw-semibold">
+                Third featurette heading.<br>
+                <span class="text-body-secondary my-5">Unforgettable.</span>
+              </h2>
+              <p class="lead fs-3 my-3">
+                "Yet another one to complete the set. Strong and powerful words."
+              </p>
+              <p class="second fs-5 fw-medium">Dewi & Rangga</p>
+            </div>
+            <div class="col-md-5 text-center">
+              <img src="./images/Cakra.svg" class="img-fluid mx-auto" alt="Placeholder image">
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+  
+
+<section id="cta" class="py-5">
+  <div class="container-xl">
+    <div class="row align-items-center min-vh-50">
+      <!-- Text Section -->
+      <div class="col-lg-7 order-lg-2 text-center text-lg-start">
+        <h2 class="featurette-heading px-4 mt-5 fw-bold display-4" style="max-width:700px;">
+          Give Them Hope. <span class="text-success">Donate Today</span>
+        </h2>
+        <p class="lead px-4 mt-3">
+          Your donation provides food, shelter, and medical care for animals in need.
+          Every contribution — big or small — helps us rescue and protect more lives.
+          Be the reason they have a brighter tomorrow.
+        </p>
+        <div class="px-4 mt-5 mb-5">
+          <a href="#donation-form" class="btn btn-success btn-lg px-5 py-3">
+            Donate Now
+          </a>
+        </div>
+      </div>
+
+      <!-- Image Section -->
+      <div class="col-lg-5 order-lg-1 text-center ">
+        <img 
+          class="img-fluid mt-4 py-3" 
+          src="./images/Donate 500.svg" 
+          alt="Illustration of a dog and cat waiting for help" 
+          loading="lazy"
+        >
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Footer -->
+<footer class="d-flex flex-column align-items-center py-4 mt-5 border-top bg-light">
+  <!-- Logo -->
+  <a href="/" class="mb-3 my-2">
+    <img src="./images/Black Dog.svg" alt="Logo" width="30" height="24" />
+  </a>
+   <!-- Copyright -->
+  <p class="text-body-secondary mb-0">
+    © 2025 Save Us Project, Inc
+  </p>
+</footer>
+  </div>
+ 
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const carouselElement = document.querySelector('#featuretteCarousel');
+      const carousel = new bootstrap.Carousel(carouselElement, {
+        interval: 5000, // Set interval to 5 seconds
+        ride: 'carousel',
+        touch: true,
+        pause: false
+      });
+
+      // Pastikan swipe bekerja lancar di HP
+      let touchStartX = 0;
+      let touchEndX = 0;
+
+      carouselElement.addEventListener('touchstart', function (e) {
+        touchStartX = e.changedTouches[0].screenX;
+      });
+
+      carouselElement.addEventListener('touchend', function (e) {
+        touchEndX = e.changedTouches[0].screenX;
+        if (touchEndX < touchStartX - 50) {
+          carousel.next();
+        }
+        if (touchEndX > touchStartX + 50) {
+          carousel.prev();
+        }
+      });
+    });
+    document.querySelectorAll('.navbar-nav .nav-link').forEach(link => {
+    link.addEventListener('click', function() {
+      document.querySelectorAll('.navbar-nav .nav-link').forEach(item => 
+        item.classList.remove('active')
+      );
+      this.classList.add('active');
+    });
+  });
+</script>
+</body>
+
+</html>
